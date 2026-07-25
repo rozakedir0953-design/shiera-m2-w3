@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> My Todolist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header-bg"></div>
+
+  <div class="todo-wrapper">
+    <header class="todo-header">
+      <h1>TODO</h1>
+      <button class="theme-toggle" aria-label="Toggle Theme">
+        
+      </button>
+    </header>
+
+    
+    <div class="todo-input-container"><div class="circle-placeholder"></div><input type="text" placeholder="Create a new todo..." class="todo-input">
+    </div>
+
+    <div class="todo-card">
+      <div class="todo-list">
+
+    
+        <label class="todo-item">
+          <input type="checkbox" >
+          <span class="checkbox-circle"></span>
+          <span class="todo-text">wake up early </span>
+          <button class="delete-btn">&times;</button>
+        </label>
+
+
+        <label class="todo-item">
+          <input type="checkbox">
+          <span class="checkbox-circle"></span>
+          <span class="todo-text">perform praying</span>
+          <button class="delete-btn">&times;</button>
+        </label>
+
+        <label class="todo-item">
+          <input type="checkbox">
+          <span class="checkbox-circle"></span>
+          <span class="todo-text"> reciting QUREAN</span>
+          <button class="delete-btn">&times;</button>
+        </label>
+
+      
+        <label class="todo-item">
+          <input type="checkbox">
+          <span class="checkbox-circle"></span>
+          <span class="todo-text">making breakfast</span>
+          <button class="delete-btn">&times;</button>
+        </label>
+
+      
+        <label class="todo-item">
+          <input type="checkbox">
+          <span class="checkbox-circle"></span>
+          <span class="todo-text">helping with houshold</span>
+          <button class="delete-btn">&times;</button>
+        </label>
+
+        <label class="todo-item">
+          <input type="checkbox">
+          <span class="checkbox-circle"></span>
+          <span class="todo-text">practicing my project</span>
+          <button class="delete-btn">&times;</button>
+        </label>
+
+      </div>
+
+      
+      <footer class="todo-footer">
+        <span class="items-left">5 items left</span>
+        
+        <div class="filters">
+          <span class="filter-link active">All</span>
+          <span class="filter-link">Active</span>
+          <span class="filter-link">Completed</span>
+        </div>
+
+        <button class="clear-btn">Clear Completed</button>
+      </footer>
+    </div>
+
+   
+    <p class="drag-hint">Drag and drop to reorder list</p>
+  </div>
+
+</body>
+</html>
